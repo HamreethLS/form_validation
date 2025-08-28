@@ -1,0 +1,27 @@
+/* Custom styles */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Style for the error messages */
+.error-message {
+    color: #ef4444; /* red-500 */
+    font-size: 0.875rem; /* text-sm */
+    margin-top: 0.25rem;
+    display: none; /* Hidden by default */
+}
+
+/* Style for invalid input fields */
+.input-error {
+    border-color: #ef4444; /* red-500 */
+}
+
+/* Style for valid input fields */
+.input-success {
+    border-color: #22c55e; /* green-500 */
+}
+
+/* Styles for the success modal */
+.hidden {
+    display: none;
+}
